@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الدولة الأموية والدولة العباسية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Tahoma, Arial, sans-serif;
+    }
+
+    body{
+      background: #f4f6fb;
+      color: #111;
+      line-height: 1.7;
+    }
+
+    header{
+      background: linear-gradient(90deg,#0b5cff,#3b82f6);
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    header h1{
+      font-size: 26px;
+    }
+
+    header p{
+      font-size: 14px;
+      opacity: .9;
+    }
+
+    .container{
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card{
+      background: white;
+      padding: 18px;
+      margin-bottom: 20px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    h2{
+      color: #0b5cff;
+      margin-bottom: 10px;
+    }
+
+    p{
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    /* ===== GALLERY ===== */
+    .gallery{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .gallery img{
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .gallery img:hover{
+      transform: scale(1.03);
+    }
+
+    /* ===== KING CARDS ===== */
+    .king{
+      background: #f9fafb;
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .king img{
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .king p{
+      margin-top: 6px;
+      font-size: 14px;
+    }
+
+    footer{
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #555;
+    }
+
+    /* ===== LIGHTBOX ===== */
+    .lightbox{
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    .lightbox img{
+      max-width: 90%;
+      max-height: 85%;
+      border-radius: 10px;
+    }
+
+    @media(max-width:600px){
+      .gallery img{height: 180px;}
+      .king img{height: 170px;}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>الدولة الأموية والدولة العباسية</h1>
+  <p>موقع تعليمي شامل بالصور والملوك</p>
+</header>
+
+<div class="container">
+
+  <!-- نبذة -->
+  <div class="card">
+    <h2>نبذة عامة</h2>
+    <p><b>الدولة الأموية:</b> قامت عام 661م، وكانت عاصمتها دمشق، وامتدت من الصين شرقًا حتى الأندلس غربًا.</p>
+    <p><b>الدولة العباسية:</b> قامت عام 750م، واتخذت بغداد عاصمة لها، واشتهرت بازدهار العلوم والترجمة.</p>
+  </div>
+
+  <!-- الأموية -->
+  <div class="card">
+    <h2>الدولة الأموية</h2>
+    <p>من أهم إنجازاتها: تعريب الدواوين، سك العملة الإسلامية، تنظيم البريد، وبناء الجامع الأموي.</p>
+
+    <div class="gallery">
+        <img src="images.jpeg" alt="">
+        <img src="download (1).jpeg" alt="">
+        <img src="download.jpeg" alt="">
+    </div>
+  </div>
+
+  <!-- العباسية -->
+  <div class="card">
+    <h2>الدولة العباسية</h2>
+    <p>ازدهرت العلوم مثل الطب والفلك والرياضيات، وظهر بيت الحكمة في بغداد كمركز عالمي للعلم.</p>
+
+    <div class="gallery">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Abbasids850.png">
+    <img src="download (2).jpeg" alt="">
+    <img src="download (3).jpeg" alt="">
+    </div>
+  </div>
+
+  <!-- ملوك الأمويين -->
+  <div class="card">
+    <h2>ملوك / خلفاء الدولة الأموية</h2>
+
+    <div class="gallery">
+      <div class="king">
+        <img src="download (5).jpeg" alt="">
+        <p><b>معاوية بن أبي سفيان</b><br>أول خلفاء الدولة الأموية</p>
+      </div>
+
+      <div class="king">
+        <img src="download (6).jpeg">
+        <p><b>عبد الملك بن مروان</b><br>من أقوى خلفاء بني أمية</p>
+      </div>
+
+      <div class="king">
+        <img src="download (7).jpeg">
+        <p><b>مروان بن محمد</b><br>آخر خلفاء الدولة الأموية</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ملوك العباسيين -->
+  <div class="card">
+    <h2>ملوك / خلفاء الدولة العباسية</h2>
+
+    <div class="gallery">
+      <div class="king">
+        <img src="download (8).jpeg">
+        <p><b>أبو العباس السفاح</b><br>أول خلفاء الدولة العباسية</p>
+      </div>
+
+      <div class="king">
+        <img src="download (9).jpeg">
+        <p><b>أبو جعفر المنصور</b><br>مؤسس مدينة بغداد</p>
+      </div>
+
+      <div class="king">
+        <img src="download (10).jpeg">
+        <p><b>هارون الرشيد</b><br>أشهر خلفاء الدولة العباسية</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © مشروع تاريخي تعليمي — HTML / CSS / JS
+</footer>
+
+<!-- نافذة تكبير الصور -->
+<div class="lightbox" id="lightbox">
+  <img id="lightImg">
+</div>
+
+<script>
+  const images = document.querySelectorAll('.gallery img');
+  const lightbox = document.getElementById('lightbox');
+  const lightImg = document.getElementById('lightImg');
+
+  images.forEach(img=>{
+    img.addEventListener('click',()=>{
+      lightbox.style.display = "flex";
+      lightImg.src = img.src;
+    });
+  });
+
+  lightbox.addEventListener('click',()=>{
+    lightbox.style.display = "none";
+  });
+</script>
+
+</body>
+</html>
